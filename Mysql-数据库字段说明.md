@@ -16,3 +16,12 @@ jvm_name:
 name:类的名字
 instances:实例个数
 pergen:是否在永久代（0表示否）
+
+数据库表：systeminfo_table
+time:时间（2016-12-26 11:14:28）
+cpu：cpu使用率
+http_times:http相应时间单位ms
+session_count:当前回话个数
+thread_count:线程个数
+used_memory：使用的内存
+
